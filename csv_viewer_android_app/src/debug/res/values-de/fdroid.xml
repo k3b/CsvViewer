@@ -26,7 +26,7 @@
 <resources>
     <!-- Optional: This becomes .../fastlane/metadata/android/title.txt.
       See https://f-droid.org/docs/Build_Metadata_Reference/#Name
-      Example: If spanish title="Manejador de fotos" then the App name/title in F-Droid-store becomes "CsvViewer (Manejador de fotos)" -->
+      -->
     <string name="title">CsvViewer</string>
     <!-- This becomes .../fastlane/metadata/android/short_description.txt.
     See https://f-droid.org/docs/Build_Metadata_Reference/#Summary -->
@@ -60,6 +60,7 @@
   * Zahlen (Integer/Long)
   * (Noch nicht implementiert): Dezimalzahlen (Double)
   * String, wenn kein anderer Typ erkannt wird
+* Displays CSV-Data with Action 'SEND', 'SENDTO' and 'VIEW' with mimeTypes 'text/csv', 'text/comma-separated-values' and 'application/vnd.ms-excel'.
 
 ## Anforderungen
 * MinSdk = 21 = Lollipop (oder höher)

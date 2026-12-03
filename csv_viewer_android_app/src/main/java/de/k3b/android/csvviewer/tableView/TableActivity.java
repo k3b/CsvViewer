@@ -36,6 +36,9 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.SearchView;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
 import androidx.documentfile.provider.DocumentFile;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
@@ -105,9 +108,15 @@ public class TableActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        // savedInstanceState.getString();
+
         state = savedInstanceState == null ? new State() : (State) savedInstanceState.getSerializable(KEY_INSTANCE_STATE);
         setContentView(R.layout.activity_table);
+
+        /* workaround for issue #1: a OnePlus device (Android 16) requires additional inset so
+            that the appbar does not overlap the table header.
+            With my Motorola device (Android14) this problem does not exists.
+         */
+        fixInsetsIssue(findViewById(R.id.myTableView));
 
         recyclerView = findViewById(R.id.tableRecycler);
         headerRow = findViewById(R.id.headerRow);
@@ -130,6 +139,35 @@ public class TableActivity extends AppCompatActivity {
         this.modelFiltered = state.createFilteredModel(modelLoaded);
 
         refilterTableView();
+    }
+
+    /**
+     * try to fix https://github.com/k3b/CsvViewer/issues/1
+     * Fixes issue found by https://gitlab.com/junkerderprovinz:
+     * > On Android 16 (emulator and a OnePlus) the table starts under the status bar and the app bar:
+     * > the header row is hidden, so the columns can't be sorted, (...)
+     *
+     * Testet with
+     * * Emulator with "Next 10" and Android17, no PlayServices
+     * ** Flavor minApi29Debug
+     * ** Flavor minApi21Debug
+     * * physical device manufacturer="Motorola" with Android14, with PlayServices
+     * ** Flavor minApi29Debug
+     * ** Flavor minApi21Debug
+     * * physical device manufacturer="LG" with Android10, with PlayServices
+     * ** Flavor minApi29Debug
+     * ** Flavor minApi21Debug
+     *
+     * Note on my android-14 and android-10 the app works as expected without calling fixInsetsIssue
+     */
+    private void fixInsetsIssue(View mainView) {
+        if (mainView != null) {
+            ViewCompat.setOnApplyWindowInsetsListener(mainView, (v, insets) -> {
+                Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+                v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+                return insets;
+            });
+        }
     }
 
     @Override

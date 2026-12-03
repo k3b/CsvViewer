@@ -27,6 +27,7 @@
 <li>Zahlen (Integer/Long)</li>
 <li>(Noch nicht implementiert): Dezimalzahlen (Double)</li>
 <li>String, wenn kein anderer Typ erkannt wird</li>
+<li>Displays CSV-Data with Action 'SEND', 'SENDTO' and 'VIEW' with mimeTypes 'text/csv', 'text/comma-separated-values' and 'application/vnd.ms-excel'.</li>
 </ul>
 <h2>Anforderungen</h2>
 <ul>

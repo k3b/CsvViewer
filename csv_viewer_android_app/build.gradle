@@ -20,6 +20,7 @@ android {
         Version history
             0.1   (1000) : Initial Version
             0.1.1 (2000) : fixed columnfilter; fixed data loss after screen rotation; added rowContainsFilter🔎
+            0.1.2 (2100) : bugfix #1 (APP-Bar overlaps Table-Header with OnePlus (api16))
          */
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
