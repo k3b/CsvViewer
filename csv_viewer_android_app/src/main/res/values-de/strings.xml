@@ -2,9 +2,9 @@
 <!--
 Deutsch (German) by k3b
 
-Copyright (C) 2014-2018 k3b
+Copyright (C) 2026 k3b
 
-This file is part of de.k3b.android.toGoZip (https://github.com/k3b/ToGoZip/)
+This file is part of de.k3b.android.CsvViewer (https://github.com/k3b/CsvViewer/)
 
 This program is free software: you can redistribute it and/or modify it
 under the terms of the GNU General Public License as published by
@@ -25,4 +25,5 @@ this program. If not, see <http://www.gnu.org/licenses/>
     <string name="filter_text_empty">Leer</string>
     <string name="filter_text_non_empty">Nicht-Leer</string>
 
+    <string name="about_title">Info über CsvViewer</string>
 </resources>

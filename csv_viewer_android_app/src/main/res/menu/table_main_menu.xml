@@ -11,5 +11,9 @@
         android:id="@+id/action_clear_filter"
         android:title="@string/cmd_reset_filter"
         />
+    <item
+        android:id="@+id/action_about"
+        android:title="@string/about_title"
+        />
 </menu>
 

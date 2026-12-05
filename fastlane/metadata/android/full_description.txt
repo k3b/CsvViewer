@@ -1,18 +1,3 @@
-<?xml version="1.0" encoding="utf-8" ?>
-<!--
-/* 
- * This file is part of "CsvViewer" .
- *
- * Localized Aboutbox within the app
- */
- -->
-<resources>
-  <!--!!generated from .../values/fdroid.xml!!-->
-  <string name="about_content_about"><![CDATA["
-<h1>CsvViewer</h1>
-<br />
-<h2>Android App to show/sort/find csv database content in a table view.</h2>
-<br />
 <h2>Why does every release has differnt Android APKs (called 'flavors'): minSdkXX</h2>
 <ul>
 <li>minSdk29 is optimized for Android-10 ('Q') and later: it does not run on Android-9 and earlier.</li>
@@ -62,9 +47,3 @@
 <li>MinSdk=21=LOLLIPOP=Android-5 (or later)</li>
 <li>enough memory to keep the complete csv file in memory</li>
 </ul>
-<br />
-<br />
-<br />
-<br />
-  "]]></string>
-</resources>

@@ -53,6 +53,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import de.k3b.android.csvviewer.R;
+import de.k3b.android.csvviewer.util.AboutDialog;
 import de.k3b.android.csvviewer.util.AndroidModelHelper;
 import de.k3b.android.csvviewer.util.IntentUtil;
 import de.k3b.csvviewer.lib.csv.Csv2TableModel;
@@ -194,6 +195,9 @@ public class TableActivity extends AppCompatActivity {
         if (itemId == R.id.action_clear_filter) {
             onActionClearFilterList();
 
+            return true;
+        } else if (itemId == R.id.action_about) {
+            AboutDialog.createAboutDialog(this).show();
             return true;
         }
         return super.onOptionsItemSelected(item);

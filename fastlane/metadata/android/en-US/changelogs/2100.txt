@@ -1,1 +1,4 @@
 * Version 0.1.2 (2100)
+* [bug] fixed #1: OnePlus (Android 16) Statusbar overlaps table header
+* [Feature] #3: Add Menü "About" to display Version Info
+* TODO [bug] #2: When filtering is active, sorting does not work

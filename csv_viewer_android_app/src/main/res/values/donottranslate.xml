@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-Copyright (C) 2014-2021 k3b
+Copyright (C) 2026 k3b
 
-This file is part of de.k3b.android.toGoZip (https://github.com/k3b/ToGoZip/)
+This file is part of de.k3b.android.CsvViewer (https://github.com/k3b/CsvViewer/)
 
 This program is free software: you can redistribute it and/or modify it
 under the terms of the GNU General Public License as published by
@@ -22,5 +22,65 @@ this program. If not, see <http://www.gnu.org/licenses/>
     resources that should NOT be localized
 -->
 <resources>
-    <string name="app_name" translatable="false">Csv Viewer</string>
+    <string name="app_name" translatable="false">CsvViewer</string>
+
+    <!-- shown in about-box. $versionName$, $about$, $translate$. are placeholders that will be replaced  -->
+    <string name="about_content"><![CDATA["
+<html><body>
+<a href="https://github.com/k3b/CsvViewer/wiki"><b>CsvViewer</b></a><br/>Version $versionName$
+<br />
+<hr />
+$about$
+<hr />$translate$
+<hr />
+<h2>Links</h2>
+<ul>
+  <li>Source code of current version of CsvViewer at git repository@github.com<br />
+    <a href="http://github.com/k3b/CsvViewer/">https://github.com/k3b/CsvViewer/</a></li>
+  <li>Java library to process CSV Files<br />
+    <a href="https://opencsv.sourceforge.net/">https://opencsv.sourceforge.net/</a></li>
+  <li>Java library to process CSV Files<br />
+    <a href="https://commons.apache.org/proper/commons-io/">apache commons-io</a></li>
+  <li>slf4j logging for java org.slf4j:slf4j-api<br />
+    <a href="http://www.slf4j.org/">http://www.slf4j.org/</a>
+  </li>
+  <li>junit Testing support junit:junit<br />
+    <a href="http://junit.org/">http://junit.org/</a>
+  </li>
+  <li>powermock-mockito Testing support powermock-api-mockito<br />
+    <a href="http://code.google.com/p/powermock/">https://code.google.com/p/powermock/</a><br />
+    <a href="http://github.com/mockito/mockito">http://github.com/mockito/mockito</a>
+  </li>
+</ul>
+<br />
+<hr />
+<h2>Legal stuff</h2>
+<b>CsvViewer</b>&nbsp;<br />
+&nbsp;<br />
+Copyright (c) 2026 by k3b<br />
+Licensed under GPL, Version 3.0 or later.<br />
+<br />
+Android is a trademark of Google Inc. Use of this trademark is subject
+to Google Permissions.
+<br />
+<hr /><br />
+
+</body></html>
+"]]>
+</string>
+
+    <!-- added to all language specific about boxes as $translate$ -->
+    <string name="about_translate" translatable="false"><![CDATA["
+	App and internet homepage available in these languages:<ul>
+	<li>
+<a href="https://github.com/k3b/CsvViewer/wiki/home-de">de</a>,&nbsp;
+<a href="https://github.com/k3b/CsvViewer/wiki/home"   >en</a>,&nbsp;
+	</li>
+	<li>
+		<b>Merge-Requests with translations of strings.xml and fdroid.xml are welcome.</b>
+		Note: fdroid.xml is used to generate a description for f-droid, the github-wiki and text for the aboutbox (generated-from-fdroid.xml).
+	</li>
+</ul>
+	"]]></string>
+
 </resources>

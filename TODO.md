@@ -1,6 +1,4 @@
-### next
-* on rotattion dataloss
-* App with title, menu, quicksearch
+done #1 #3
 
 ### api
 
@@ -127,3 +125,4 @@ if ("/header".equals(uri.getPath())) {
 Toast.makeText(this, "Link clicked", Toast.LENGTH_SHORT).show();
 }
 }
+ 
