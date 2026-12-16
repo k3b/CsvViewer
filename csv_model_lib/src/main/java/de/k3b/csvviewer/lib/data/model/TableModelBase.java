@@ -95,14 +95,14 @@ public abstract class TableModelBase implements TableModelApi {
     }
 
     /** throws IllegalArgumentException if rowNumber or columnNumber is not valid */
-    protected void check(Integer rowNumber, int columnNumber) {
+    protected void check(int rowNumber, int columnNumber) {
         checkColumnNumber(columnNumber);
         if (rowNumber < 0  || rowNumber >= getRowCount()) {
             throw new IllegalArgumentException(String.format("Row %d must be between 0 and %d", rowNumber, getRowCount() - 1));
         }
     }
 
-    /** throws IllegalArgumentException if rowNumber or columnNumber is not valid */
+    /** throws IllegalArgumentException if columnNumber is not valid */
     private void checkColumnNumber(int columnNumber) {
         if (columnNumber < 0  || columnNumber >= getColumnCount()) {
             throw new IllegalArgumentException(String.format("Column %d must be between 0 and %d", columnNumber, getColumnCount() - 1));

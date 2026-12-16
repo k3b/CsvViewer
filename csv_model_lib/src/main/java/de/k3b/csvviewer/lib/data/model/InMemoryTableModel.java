@@ -150,7 +150,7 @@ public class InMemoryTableModel extends TableModelBase {
      * @param rowNumber    the rowNumber whose value is to be queried
      * @param columnNumber the columnNumber whose value is to be queried
      * @return the Object at the specified cell
-     * @throws IllegalArgumentException if rowNumber or columnNumber is not valid. See {@link #check(int, int)} )}
+     * @throws IllegalArgumentException if rowNumber or columnNumber is not valid. See {@link #check(int, int)}
      */
     @Override @Nullable
     public Object getValueAt(int rowNumber, int columnNumber) {

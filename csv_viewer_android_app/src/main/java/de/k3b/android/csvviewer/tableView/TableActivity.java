@@ -262,9 +262,9 @@ public class TableActivity extends AppCompatActivity {
             dir ="^";
         }
 
+        refilterTableView();
         this.modelFiltered.sortBy(state.sortOrder);
         Log.i(TAG, modelFiltered.getColumnNames()[columnNumber] + dir + ": " + state.sortOrder);
-        refilterTableView();
     }
 
     private Integer negate(int columnNumber) {

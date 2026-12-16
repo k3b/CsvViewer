@@ -173,6 +173,7 @@ public class TableModelUtils {
         } else {
             result = sourceModel;
         }
+
         return result;
     }
 
